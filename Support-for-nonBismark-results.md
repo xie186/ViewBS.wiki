@@ -32,5 +32,5 @@ chr1    C       3001690 --      --      1.0     5       5
 ```
 
 ```
-perl lib/scripts/bsseeker2bismark.pl data/bsseeker_CGmap.tab 1 bsseeker2bismark_res.rep.txt
+perl bsseeker2bismark.pl bsseeker_CGmap.tab 1 bsseeker2bismark_res.rep.txt
 ```
