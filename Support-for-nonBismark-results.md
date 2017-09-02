@@ -1,6 +1,10 @@
-# BRAT
+# [BRAT](http://compbio.cs.ucr.edu/brat/)
 
 ```
+perl lib/scripts/brat2bismark.pl
+
+Usage:
+    perl brat2bismark.pl <brat methlation output> <Minimum depth> <Output file>
 
 ```
 
