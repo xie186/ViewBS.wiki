@@ -1,5 +1,13 @@
 # How to merge figures into one graph
 
+## Use script in ViewBS to do so:
+
+Example as below:
+
+```
+
+```
+
 ```
 
 p1 <- readRDS("")
