@@ -1,12 +1,14 @@
 # How to merge figures into one graph
 
-## Use script in ViewBS to do so:
+## 1. Use script in ViewBS to do so:
 
 Example as below:
 
 ```
 
 ```
+
+## 2. Use the template below to merge multiple figures into one graph. 
 
 ```
 
