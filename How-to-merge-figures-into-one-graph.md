@@ -1,4 +1,8 @@
-# How to merge figures into one graph
+# How to merge figures into one graph 
+
+In ViewBS, all the figure objects will be saved into RDS files. The users can restore the RDS files and merge the figures into one graph. 
+
+There are two ways to do this: 1) use the helper script named `mer_fig.R `; 2) the users can write R script to read the RDS files and merge the figures into one graph with [`cowplot`](https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html). 
 
 ## 1. Use the R script in ViewBS to do so:
 
