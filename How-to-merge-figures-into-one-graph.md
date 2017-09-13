@@ -50,7 +50,7 @@ Execution halted
 ## 2. Use the template below to merge multiple figures into one graph. 
 
 ```
-library(cowplot)
+library(cowplot) # https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html
 p1 <- readRDS("BisNonConvRate/cmt2_proj_allsam.tab.rds")
 p2 <- readRDS("MethGlobal/cmt2_proj_allsam.tab.rds")
 
