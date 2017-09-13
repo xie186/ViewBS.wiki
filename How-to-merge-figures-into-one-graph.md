@@ -67,5 +67,5 @@ save_plot("plot2by2.pdf", plot2by2,
 
 Here is how `plot2by2.png` looks like:
 
-![](https://github.com/xie186/ViewBS/blob/master/image/BisNonConversionRate_example1.png)
+![](https://github.com/xie186/ViewBS/blob/master/image/plot2by2.png)
 
