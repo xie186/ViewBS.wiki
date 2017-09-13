@@ -1,10 +1,49 @@
 # How to merge figures into one graph
 
-## 1. Use script in ViewBS to do so:
+## 1. Use the R script in ViewBS to do so:
 
 Example as below:
 
 ```
+cd $PATH2testdata
+Rscript ../../lib/scripts/mer_fig.R --input BisNonConvRate/cmt2_proj_allsam.tab.rds,MethGlobal/cmt2_proj_allsam.tab.rds,MethHeatmap/CHG_hypo_DMR_drm12cmt23_to_WT_MethHeatmap_CHG.pdf.rds --output testplot_col2.pdf --aspect_ratio 1.5 --ncol 2
+```
+
+Please see the following for the help information:
+
+```
+$ Rscript ../../lib/scripts/mer_fig.R -h
+
+USAGE
+    Usage: Rscript mer_fig.R --input <fig1.rds,fig2.rds> --labels <A,B,C,D> [options]
+
+DESCRIPTION
+    mer_fig.R is developed to merge figures into on graph.
+
+Options
+    -help | -h
+            Prints the help message and exits.
+
+    --input [required]
+           - RDS files. <fig1.rds,fig2.rds...>
+
+    --labels [optional]
+           - Labesl for each figure. Default: <A,B,C,D...>
+
+    --output [optional]
+           - Output files for the graph. Default: cowplot_mer_fig.pdf
+
+    --ncol [optional]
+           - Number of columns on the graph.
+
+    --base_height [optional]
+           - The height (in inches) of each sub-plot
+
+    --base_aspect_ratio [optional]
+           -  The aspect ratio of each sub-plot. Default: 1.6
+
+Error: Please check the help information!
+Execution halted
 
 ```
 
