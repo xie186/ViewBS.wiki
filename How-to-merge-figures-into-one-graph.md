@@ -69,4 +69,4 @@ Here is how `plot2by2.png` looks like:
 
 ![](https://github.com/xie186/ViewBS/blob/master/image/plot2by2.png)
 
-> Further improvement of the graph can be done in [InkScape](https://inkscape.org/en/release/0.92.2/). 
+> __Further improvement of the graph can be done in [InkScape](https://inkscape.org/en/release/0.92.2/).__
