@@ -1,0 +1,6 @@
+# Published paper
+
+Luo H, Lin S. Evaluation of Classical Statistical Methods for Analyzing BS-Seq Data. OBM Genetics 2018;2(4):053; doi:10.21926/obm.genet.1804053.
+
+Mollee Dworkin†, Shaojun Xie†, Malay Saha, Jyothi Thimmapuram and Venu (Kal) Kalavacharla. Analyses of methylomes of upland and lowland switchgrass (Panicum virgatum) ecotypes using MeDIP-seq and BS-seq; https://doi.org/10.1186/s12864-017-4218-0
+
