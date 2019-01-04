@@ -1,5 +1,11 @@
 
-## Installation with `conda`
+## Installation with `conda` from `requirement.txt`
+
+```
+conda create --name <env> --file requirement.txt
+```
+
+## Installation with `conda` from scratch
 
 ```
 conda create -n ViewBS
