@@ -2,7 +2,10 @@
 ## Installation with `conda` from `requirement.txt`
 
 ```
+## Replace <env> with a name you want:
 conda create --name <env> --file requirement.txt
+source activate <env>
+cpanm Getopt::Long::Subcommand
 ```
 
 ## Installation with `conda` from scratch
