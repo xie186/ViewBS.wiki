@@ -1,24 +1,12 @@
 
-## Installation with `conda` from `requirement.txt`
+## Install `conda` 
+
+First you need to install `conda` following the instructions here: https://conda.io/projects/conda/en/latest/user-guide/install/index.html#id2
+
+## Installation with `conda`
 
 ```
-## Replace <env> with a name you want:
-conda create --name <env> --file requirement.txt
-source activate <env>
-cpanm Getopt::Long::Subcommand
-```
-
-## Installation with `conda` from scratch
-
-```
-conda create -n ViewBS
-source activate ViewBS
-conda install -c conda-forge perl==5.22.0.1
-conda install -c bioconda r-pheatmap
-conda install -c r r-ggplot2
-conda install -c r r-reshape2
-conda install -c conda-forge r-cowplot
-conda install -c bioconda perl-bio-db-hts
-conda install -c bioconda perl-bioperl
+conda env create --name env_ViewBS --file environment.yaml
+source activate env_ViewBS
 cpanm Getopt::Long::Subcommand
 ```
