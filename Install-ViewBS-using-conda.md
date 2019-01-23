@@ -1,7 +1,8 @@
 
 ## Install `conda` 
 
-First you need to install `conda` following the instructions here: https://conda.io/projects/conda/en/latest/user-guide/install/index.html#id2
+First you need to install `miniconda` following the instructions here: 
+https://conda.io/en/latest/miniconda.html
 
 ## Installation with `conda`
 
