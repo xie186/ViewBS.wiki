@@ -18,14 +18,23 @@ perlbrew install perl==5.24.1
 
 ```
 
-##
+## Change Perl version
 
 ```
 perlbrew use perl-5.24.1
 ```
 
-## 
+## Check installed modules
 
 ```
 perlbrew list-modules
 ```
+
+## Install R packages
+
+```
+cpanm Getopt::Long::Subcommand
+cpanm Bio::DB::HTS::Tabix 
+cpanm Bio::SeqIO
+```
+
