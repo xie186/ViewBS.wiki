@@ -17,3 +17,15 @@ perlbrew available
 perlbrew install perl==5.24.1
 
 ```
+
+##
+
+```
+perlbrew use perl-5.24.1
+```
+
+## 
+
+```
+perlbrew list-modules
+```
