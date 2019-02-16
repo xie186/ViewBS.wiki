@@ -10,3 +10,10 @@ sudo apt install perlbrew
 ```
 perlbrew available
 ```
+
+## Install a specific version
+
+```
+perlbrew install perl==5.24.1
+
+```
