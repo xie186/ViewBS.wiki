@@ -39,4 +39,8 @@ cpanm Getopt::Long::Subcommand
 cpanm Bio::DB::HTS::Tabix 
 cpanm Bio::SeqIO
 ```
+## 
 
+```
+perlbrew clone-modules 5.24.1 5.18.2
+```
