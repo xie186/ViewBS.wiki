@@ -17,6 +17,7 @@ perlbrew list
 
 ```
 perlbrew install perl==5.24.1
+perlbrew install-cpanm
 
 ```
 
