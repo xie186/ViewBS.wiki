@@ -44,3 +44,10 @@ cpanm Bio::SeqIO
 ```
 perlbrew clone-modules 5.24.1 5.18.2
 ```
+
+## Perl 
+```
+perlbrew help list-modules
+perlbrew help exec
+perlbrew help clone-modules
+```
