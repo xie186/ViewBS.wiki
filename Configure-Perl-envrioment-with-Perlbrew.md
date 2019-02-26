@@ -37,6 +37,7 @@ perlbrew list-modules
 
 ```
 cpanm Getopt::Long::Subcommand
+cpanm Getopt::Long
 cpanm Bio::DB::HTS::Tabix 
 cpanm Bio::SeqIO
 ```
