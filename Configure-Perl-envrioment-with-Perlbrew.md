@@ -10,6 +10,7 @@ sudo apt install perlbrew
 
 ```
 perlbrew available
+perlbrew list
 ```
 
 ## Install a specific version
