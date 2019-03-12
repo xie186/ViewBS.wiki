@@ -30,3 +30,8 @@ docker tag 851afd2bd80b xie186/xxx:firsttry
 docker push xie186/xxx
 ```
 
+
+
+## Reference
+
+https://ropenscilabs.github.io/r-docker-tutorial/04-Dockerhub.html
