@@ -25,5 +25,8 @@ docker images
 #rocker/verse            latest    0168d115f220     3 days ago        1.954 GB
 ```
 
-
+```
+docker tag 851afd2bd80b xie186/xxx:firsttry
+docker push xie186/xxx
+```
 
