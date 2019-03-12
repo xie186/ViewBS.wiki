@@ -34,10 +34,13 @@ docker push xie186/xxx
 ## Use `singularity` with existing `Docker` images
 
 ```
-singularity build viewvs.img docker://xie186/viewbs
+singularity pull docker://xie186/viewbs
+singularity exec viewbs.simg ViewBS --help
 ```
 
 
 ## Reference
 
 https://ropenscilabs.github.io/r-docker-tutorial/04-Dockerhub.html
+
+https://www.osc.edu/resources/getting_started/howto/howto_use_docker_and_singularity_containers_at_osc
