@@ -1,0 +1,29 @@
+# Docker
+
+* Understanding where images come from
+* Pulling a Docker image from Docker Hub
+* Pushing a Docker image to Docker Hub
+
+## Getting an image to Docker Hub
+
+Imagine you made your own Docker image and would like to share it with the world you can sign up for an account on https://hub.docker.com/. After verifying your email you are ready to go and upload your first docker image.
+
+Log in on https://hub.docker.com/
+Click on Create Repository.
+Choose a name (e.g. verse_gapminder) and a description for your repository and click Create.
+
+```
+docker login --username=xie186
+password: 1*****
+```
+
+```
+docker images
+#REPOSITORY              TAG       IMAGE ID         CREATED           SIZE
+#verse_gapminder_gsl     latest    023ab91c6291     3 minutes ago     1.975 GB
+#verse_gapminder         latest    bb38976d03cf     13 minutes ago    1.955 GB
+#rocker/verse            latest    0168d115f220     3 days ago        1.954 GB
+```
+
+
+
