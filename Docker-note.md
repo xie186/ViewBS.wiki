@@ -31,6 +31,12 @@ docker push xie186/xxx
 ```
 
 
+## Use `singularity` with existing `Docker` images
+
+```
+singularity build viewvs.img docker://xie186/viewbs
+```
+
 
 ## Reference
 
