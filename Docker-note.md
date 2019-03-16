@@ -26,8 +26,8 @@ docker images
 ```
 
 ```
-docker tag 851afd2bd80b xie186/xxx:firsttry
-docker push xie186/xxx
+docker tag 851afd2bd80b xie186/viewbs:firsttry
+docker push xie186/viewbs
 ## ${PWD}:/data: means to mount current directory under /data in the container
 docker run -v ${PWD}:/data -w /data   940ed43a2cb8 bitmapperBS --index test.fa
 ```
