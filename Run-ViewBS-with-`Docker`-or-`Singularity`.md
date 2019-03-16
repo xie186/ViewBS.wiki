@@ -1,6 +1,8 @@
 
 ## Docker
 
+`docker pull` pulls an image or a repository from a registry
+
 ```
 docker pull xie186/viewbs
 ## Use "docker run <image name>" ViewBS" to replace "ViewBS". Here is an example:
