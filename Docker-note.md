@@ -35,6 +35,11 @@ docker run -v ${PWD}:/data -w /data   940ed43a2cb8 bitmapperBS --index test.fa
 
 ## Use `singularity` with existing `Docker` images
 
+### First install `singularity`
+
+If you don't have singularity, please install it first.
+
+### Use `singularity` to pull docker image
 ```
 singularity pull docker://xie186/viewbs
 singularity exec viewbs.simg ViewBS --help
