@@ -18,7 +18,7 @@ docker run -v ${PWD}:/data -w /data bc1743f3418f ViewBS MethOneRegion --region c
 ### Build singularity image file
 
 ```
-singularity  pull docker://xie186/viewbs
+singularity pull docker://xie186/viewbs
 ```
 
 This step will generate a file named `viewbs.simg`
