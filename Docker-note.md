@@ -37,7 +37,9 @@ docker run -v ${PWD}:/data -w /data   940ed43a2cb8 bitmapperBS --index test.fa
 
 ### First install `singularity`
 
-If you don't have singularity, please install it first.
+You can either ask your administrator to install or install it yourself. 
+
+Here is the instruction to install it on Ubuntu: https://singularity.lbl.gov/install-linux#adding-the-mirror-and-installing
 
 ### Use `singularity` to pull docker image
 ```
