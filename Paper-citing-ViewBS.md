@@ -4,3 +4,6 @@ Luo H, Lin S. Evaluation of Classical Statistical Methods for Analyzing BS-Seq D
 
 Mollee Dworkin†, Shaojun Xie†, Malay Saha, Jyothi Thimmapuram and Venu (Kal) Kalavacharla. Analyses of methylomes of upland and lowland switchgrass (Panicum virgatum) ecotypes using MeDIP-seq and BS-seq. BMC Genomics, 2017, 18:851.  https://doi.org/10.1186/s12864-017-4218-0
 
+Tim Stuart, Sam Buckberry, Ryan Lister. Approaches for the Analysis and Interpretation of Whole Genome Bisulfite Sequencing Data 
+
+
