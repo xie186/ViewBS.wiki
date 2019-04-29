@@ -7,6 +7,7 @@ https://conda.io/en/latest/miniconda.html
 ## Installation with `conda`
 
 ```
+cd <ViewBS_dir>/
 conda env create --name env_ViewBS --file environment.yaml
 source activate env_ViewBS
 cpanm Getopt::Long::Subcommand
